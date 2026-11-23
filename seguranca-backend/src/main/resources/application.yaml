@@ -1,0 +1,25 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: seguranca-backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/seguranca
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: postgres
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+  web:
+    error:
+      include-message: always
+
+app:
+  api-key: tepw-2026-biblioteca
+  jwt:
+    secret: tepw-2026-unichristus-chave-secreta-do-jwt
+    expiration-minutes: 60
