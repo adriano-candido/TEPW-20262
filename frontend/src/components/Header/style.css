@@ -1,0 +1,12 @@
+.app-header {
+  display: flex;
+  align-items: center;
+  background: #FFF;
+  border-bottom: 1px solid #DCDCE6;
+  padding: 16px 32px;
+}
+
+.app-header h1 {
+  font-size: 20px;
+  color: #251FC5;
+}

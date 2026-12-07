@@ -1,0 +1,180 @@
+.user-layout {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  .user-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Mensagens de feedback ---------- */
+
+.message {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+.message button {
+  background: none;
+  border: 0;
+  font-size: 18px;
+  color: inherit;
+}
+
+.message-success {
+  background: #E6F7EE;
+  border: 1px solid #34A865;
+  color: #1E7A46;
+}
+
+.message-error {
+  background: #FDECEC;
+  border: 1px solid #E02041;
+  color: #B3162F;
+}
+
+/* ---------- Formulário ---------- */
+
+.user-form h2 {
+  font-size: 18px;
+  color: #41414D;
+}
+
+.user-form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.user-form input {
+  width: 100%;
+  height: 48px;
+  color: #333333;
+  border: 1px solid #DCDCE6;
+  border-radius: 8px;
+  padding: 0 16px;
+}
+
+.user-form input:focus {
+  outline: none;
+  border-color: #251FC5;
+}
+
+.user-form-actions {
+  margin-top: 16px;
+  display: flex;
+  gap: 8px;
+}
+.button {
+  flex: 1;
+  height: 48px;
+  background: #251FC5;
+  border: 0;
+  border-radius: 8px;
+  color: #FFF;
+  font-weight: 700;
+  transition: filter 0.2s;
+}
+
+.button:hover {
+  filter: brightness(70%);
+}
+
+.button-secondary {
+  background: #FFF;
+  color: #737380;
+  border: 1px solid #DCDCE6;
+}
+
+/* ---------- Listagem ---------- */
+
+.user-list-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-list-header h2 {
+  font-size: 18px;
+  color: #41414D;
+}
+
+.badge {
+  background: #251FC5;
+  color: #FFF;
+  border-radius: 12px;
+  padding: 2px 10px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.user-list-empty {
+  margin-top: 16px;
+  color: #737380;
+}
+
+.user-table {
+  width: 100%;
+  margin-top: 16px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.user-table th,
+.user-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #DDDDDD;
+  text-align: left;
+}
+
+.user-table th {
+  color: #41414D;
+}
+
+.user-table tr:hover td {
+  background: #F8F8FC;
+}
+
+.user-table tr.editing td {
+  background: #EEEDFB;
+}
+
+.user-table th:first-child,
+.user-table td:first-child {
+  text-align: center;
+}
+.user-actions-cell {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.action-button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #251FC5;
+  background: #FFF;
+  color: #251FC5;
+  font-size: 13px;
+  font-weight: 500;
+  margin: 0 4px;
+  transition: filter 0.2s;
+}
+
+.action-button:hover {
+  filter: brightness(85%);
+}
+
+.action-button-danger {
+  border-color: #E02041;
+  color: #E02041;
+}
